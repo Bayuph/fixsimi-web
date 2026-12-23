@@ -1,0 +1,4 @@
+# File rahasia (API key, password) jangan ikut ke GitHub
+.env
+.env.*
+!.env.example
